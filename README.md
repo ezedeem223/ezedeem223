@@ -8,7 +8,7 @@ I develop and evaluate visual learning systems, from action-conditioned video ge
 
 **[Website](https://ezedeem223.github.io/)** · **[Research portfolio](https://github.com/ezedeem223/mohamad-sabbagh-ai-research-portfolio)** · **[LinkedIn](https://www.linkedin.com/in/mohamed-sabbagh-b3a709309)** · **[Research evidence][wm-report]**
 
-**Explore:** [World Models](#object-aware-autoregressive-video-world-models) · [ECG](#ecg-image-to-signal-reconstruction) · [Satellite](#-satellite-agricultural-land-classification) · [Aircraft](#-aircraft-damage-classification--reporting) · [Waste](#-waste-classification-with-vgg16) · [Rainfall](#-australian-rainfall-prediction)
+**Explore:** [World Models](#user-content-object-aware-autoregressive-video-world-models) · [ECG](#user-content-ecg-image-to-signal-reconstruction) · [Satellite](#user-content--satellite-agricultural-land-classification) · [Aircraft](#user-content--aircraft-damage-classification--reporting) · [Waste](#user-content--waste-classification-with-vgg16) · [Rainfall](#user-content--australian-rainfall-prediction)
 
 <picture>
   <source media="(max-width: 900px)" srcset="assets/research-identity-compact.svg">
