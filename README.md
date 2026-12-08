@@ -8,7 +8,7 @@ I develop and evaluate visual learning systems, from action-conditioned video ge
 
 **[Website](https://ezedeem223.github.io/)** · **[Research portfolio](https://github.com/ezedeem223/mohamad-sabbagh-ai-research-portfolio)** · **[LinkedIn](https://www.linkedin.com/in/mohamed-sabbagh-b3a709309)** · **[Research evidence][wm-report]**
 
-**Explore:** [World Models](#object-aware-autoregressive-video-world-models) · [ECG](#ecg-image-to-signal-reconstruction) · [Satellite](#satellite-agricultural-land-classification) · [Aircraft](#aircraft-damage-classification--reporting) · [Waste](#waste-classification-with-vgg16) · [Rainfall](#australian-rainfall-prediction)
+**Explore:** [World Models](#object-aware-autoregressive-video-world-models) · [ECG](#ecg-image-to-signal-reconstruction) · [Satellite](#-satellite-agricultural-land-classification) · [Aircraft](#-aircraft-damage-classification--reporting) · [Waste](#-waste-classification-with-vgg16) · [Rainfall](#-australian-rainfall-prediction)
 
 <picture>
   <source media="(max-width: 900px)" srcset="assets/research-identity-compact.svg">
@@ -41,34 +41,34 @@ Recorded findings: **60.24% lower ball reconstruction MAE** — R3→R4, exposed
 
 **[Runtime][ecg-code] · [Brief][ecg-brief] · [Synthetic evidence][ecg-evidence]**
 
-<a href="assets/ecg-methods.svg"><picture>
+<picture>
   <source media="(max-width: 900px)" srcset="assets/ecg-methods-compact.svg">
   <img src="assets/ecg-methods.svg" width="680" alt="ECG methods map: vision, physical and numerical reconstruction, signal conditioning and validated export; primary/fallback routes are conditional, not compulsory serial segmenters. Not clinical output.">
-</picture></a>
+</picture>
 
-Explanatory methods map from the [released runtime architecture][ecg-figure-source]; the [runtime][ecg-code] defines conditional fallback and assistance.
+[Explanatory methods map](assets/ecg-methods.svg) from the [released runtime architecture][ecg-figure-source]; the [runtime][ecg-code] defines conditional fallback and assistance.
 
 ## Selected research systems
 
-### <img src="assets/satellite-mark.svg" width="24" alt=""> [Satellite Agricultural Land Classification][sat]
+### [<img src="assets/satellite-mark.svg" width="24" alt=""> Satellite Agricultural Land Classification][sat]
 
 **Convolution → tokens → attention.** Four CNN/CNN–ViT routes across TensorFlow/Keras and PyTorch classify agricultural/non-agricultural land. Hybrids bridge convolutional features into QKV multi-head self-attention; the Keras route adds [learned positional representations][sat-position] for Transformer global context. Historical comparisons retain checkpoint provenance; causal attention benefit and cross-dataset generalization remain unestablished.
 
 [Hybrid implementation][sat-code] · [Brief][sat-brief] · [Recorded comparison][sat-comparison]
 
-### <img src="assets/aircraft-mark.svg" width="24" alt=""> [Aircraft Damage Classification & Reporting][air]
+### [<img src="assets/aircraft-mark.svg" width="24" alt=""> Aircraft Damage Classification & Reporting][air]
 
 **Classifier + captioner → report.** VGG16 crack/dent classification and pretrained BLIP captioning feed configurable TensorFlow/PyTorch inference and inspection-support reporting interfaces. Human review is required; BLIP is not domain-fine-tuned, the classifier checkpoint is absent and aviation certification is not claimed.
 
 [Reporting API][air-code] · [Brief][air-brief] · [Report protocol][air-evidence]
 
-### <img src="assets/waste-mark.svg" width="24" alt=""> [Waste Classification with VGG16][waste]
+### [<img src="assets/waste-mark.svg" width="24" alt=""> Waste Classification with VGG16][waste]
 
 **Delivered model.** Frozen versus selectively fine-tuned VGG16 classifies organic/recyclable images: **79%→83% historical test accuracy**, same 100 images, 50/class. The bundled [.keras checkpoint][waste-checkpoint] and [predict.py][waste-code] provide the model artifact and prediction contract; this is neither fresh inference nor industrial deployment.
 
 [Brief][waste-brief] · [Checkpoint & inference card][waste-card]
 
-### <img src="assets/rainfall-mark.svg" width="24" alt=""> [Australian Rainfall Prediction][rain]
+### [<img src="assets/rainfall-mark.svg" width="24" alt=""> Australian Rainfall Prediction][rain]
 
 **Statistical data contracts.** Next-day RainTomorrow classification uses Logistic Regression, Random Forest and XGBoost, structured preprocessing, feature engineering, configured model selection and packaged training/inference. Data/feature contracts and the leakage/split-risk audit define a temporal-validation protocol; temporal validation has not been demonstrated.
 
